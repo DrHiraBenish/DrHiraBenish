@@ -1,5 +1,4 @@
-# Assalamualikum,
-I'm Dr. Hira Benish
+# Dr. Hira Benish
 
 ### Mathematician | Data Science & AI | Machine Learning | Deep Learning
 
