@@ -1,39 +1,26 @@
 # Dr. Hira Benish
 
-### Mathematician | Data Science & AI | Machine Learning | Deep Learning
+**Founder & Director of [Math & AI Lab](https://mathailab.pk/)** · Associate Professor and Head of Mathematics at Riphah International University, Sahiwal Campus
 
-Associate Professor and Head of the Department of Mathematics at Riphah International University, Sahiwal.
+[Academic portfolio](https://drhirabenish.github.io/) · [Lab on GitHub](https://github.com/math-ai-lab) · [LinkedIn](https://www.linkedin.com/in/dr-hira-benish/) · [YouTube](https://www.youtube.com/@DrHiraBenish)
 
-I have a PhD in mathematics with a focus on **Graph Theory** and more than **8 years of experience teaching mathematics at the undergraduate level across different academic departments**.
+I hold a PhD in Mathematics specializing in graph theory. I study how distances reveal structure in networks and teach students to test mathematical ideas with Python.
 
-Currently, I am expanding my work toward **Data Science, Machine Learning, Deep Learning, Artificial Intelligence, and Generative AI**, with a particular interest in connecting mathematical foundations with modern computational and AI methods.
+## A question from my research
 
----
+Imagine three stations in a line, with a sensor at the middle station. It can distinguish every pair of neighboring stations, yet both endpoints are one stop away. Can a language model spot why distinguishing neighbors is insufficient to identify every station?
 
-## What I'm Currently Working On
+[Explore the research](https://mathailab.pk/research.html#investigation) · [Try the lab’s interactive tools](https://mathailab.pk/artifacts.html)
 
-My current learning, development, and research focus is at the intersection of:
+## Selected repositories
 
-**Mathematics → Data Science → Machine Learning → Deep Learning → Artificial Intelligence**
+| Project | Focus |
+| --- | --- |
+| [Math & AI Lab website](https://github.com/math-ai-lab/math-ai-lab.github.io) | Research examples, interactive mathematics and courses |
+| [Linear algebra](https://github.com/DrHiraBenish/Linear-Algebra) | Mathematical foundations of machine learning |
+| [Sales data analysis](https://github.com/DrHiraBenish/sales-data-analysis) | Applied data analysis |
 
-I am currently working on:
-
-- Developing practical skills in **Python for Data Science and AI**
-- Data analysis, visualization, and exploratory data analysis
-- Machine Learning algorithms and model development
-- Mathematical foundations of Neural Networks and Deep Learning
-- Convolutional Neural Networks (CNNs) and representation learning
-- Attention mechanisms and Transformers
-- Graph Neural Networks (GNNs)
-- Generative AI and Large Language Models (LLMs)
-- Exploring the role of **Linear Algebra, Optimization, and Graph Theory in AI**
-- Developing research ideas connecting **Graph Theory with Machine Learning and AI**
-
-This GitHub documents my ongoing development from mathematical theory toward **data-driven and intelligent computational systems**.
-
----
-
-## Teaching Experience
+## Teaching and publications
 
 I have **8+ years of experience teaching mathematics at the undergraduate level**, working with students from different academic disciplines and programs.
 
@@ -57,30 +44,16 @@ I am particularly interested in teaching mathematics in ways that demonstrate it
 
 ---
 
-## Research and Publications
+### Research publications
 
 My research background is in **Graph Theory**, with an emerging research direction toward **Mathematics, Machine Learning, and Artificial Intelligence**.
 
 I have **4 research publications** in mathematical and graph-theoretic research.
 
+[Browse my courses](https://mathailab.pk/courses.html) · [Read my academic profile](https://drhirabenish.github.io/)
 
-### Current Research Direction
-
-My current research interests include:
-
-- Graph Theory
-- Metric Dimension and Resolving Sets
-- Network Analysis
-- Graph-Based Learning
-- Graph Neural Networks
-- Mathematics-Inspired Machine Learning
-- Mathematical Foundations of AI
-- Neural Network Architectures
-- Data-Driven Graph Analysis
-
-A key direction I am exploring is how mathematical structures and graph-theoretic concepts can contribute to the development and understanding of modern learning systems.
-
----
+<details>
+<summary>Research interests and technical tools</summary>
 
 ## Areas of Interest
 
@@ -141,54 +114,4 @@ A key direction I am exploring is how mathematical structures and graph-theoreti
 
 ---
 
-## What You Will Find Here
-
-This GitHub is being developed as a portfolio of my practical learning, teaching, and research in mathematics, data science, and artificial intelligence.
-
-Repositories will include:
-
-- Data analysis projects
-- Python programming and data science projects
-- Machine learning experiments
-- Deep learning implementations
-- Graph and network analysis
-- Graph-based machine learning
-- Mathematics for AI and Machine Learning
-- Research-oriented computational work
-- Generative AI and LLM experiments
-- Learning projects and technical explorations
-
----
-
-## My Learning Journey
-
-My current journey can be summarized as:
-
-**Mathematics → Programming and Data Analysis → Data Science → Machine Learning → Deep Learning → Generative AI and LLMs**
-
-My objective is not simply to move from one field to another, but to explore how **mathematical thinking can provide deeper understanding and new perspectives in AI and data-driven technologies**.
-
----
-
-## Long-Term Research Vision
-
-I aim to build an interdisciplinary research profile connecting:
-
-**Mathematics + Graph Theory + Data Science + Machine Learning + Artificial Intelligence**
-
-with particular interest in **graph-based learning, mathematical AI, and mathematics-informed approaches to intelligent systems**.
-
----
-
-## Let's Connect
-
-I am interested in connecting with researchers, educators, data scientists, AI practitioners, and students working at the intersection of:
-
-**Mathematics | Data Science | Machine Learning | Artificial Intelligence**
-
-Pakistan  
-Associate Professor of Mathematics  
-PhD in Mathematics — Graph Theory
-- [LinkedIn](https://www.linkedin.com/in/dr-hira-benish/)
-- [GitHub](https://github.com/DrHiraBenish)
-
+</details>
